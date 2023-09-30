@@ -1,7 +1,9 @@
-### 1. Which package/library did you select?
+## Exploration Activity #1 - Javascript
+
+##### 1. Which package/library did you select?
 Express.js
 
-### 2. What is the package/library?
+##### 2. What is the package/library?
 Express.js is a 
 
 ##### What purpose does it serve?
